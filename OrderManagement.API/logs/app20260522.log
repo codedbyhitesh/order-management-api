@@ -1,0 +1,101 @@
+2026-05-22 10:49:46.035 +00:00 [WRN] Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+2026-05-22 10:49:46.072 +00:00 [INF] User profile is available. Using '/root/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-22 10:49:46.098 +00:00 [WRN] Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://localhost:5161'.
+2026-05-22 10:49:46.137 +00:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5161: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (98): Address already in use
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-22 10:50:56.596 +00:00 [WRN] Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+2026-05-22 10:50:56.638 +00:00 [INF] User profile is available. Using '/root/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-22 10:50:56.670 +00:00 [WRN] Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://localhost:5161'.
+2026-05-22 10:50:56.711 +00:00 [INF] Now listening on: http://localhost:5161
+2026-05-22 10:50:56.712 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-22 10:50:56.712 +00:00 [INF] Hosting environment: Development
+2026-05-22 10:50:56.712 +00:00 [INF] Content root path: /workspaces/order-management-api/OrderManagement.API
+2026-05-22 10:51:00.683 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/ - null null
+2026-05-22 10:51:00.734 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/ - 404 0 null 52.2725ms
+2026-05-22 10:51:00.737 +00:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5161/, Response status code: 404
+2026-05-22 10:51:04.591 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.html - null null
+2026-05-22 10:51:04.654 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.html - 200 null text/html;charset=utf-8 62.8202ms
+2026-05-22 10:51:04.859 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.js - null null
+2026-05-22 10:51:04.861 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.js - 200 null application/javascript;charset=utf-8 2.4932ms
+2026-05-22 10:51:05.250 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - null null
+2026-05-22 10:51:05.356 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 106.2023ms
+2026-05-22 10:51:48.912 +00:00 [INF] Application is shutting down...
+2026-05-22 10:57:04.343 +00:00 [WRN] Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'RefreshToken'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-05-22 10:57:04.930 +00:00 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-05-22 10:57:05.094 +00:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-05-22 10:57:05.169 +00:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-05-22 10:57:05.184 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-05-22 10:57:05.188 +00:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-05-22 10:57:05.194 +00:00 [INF] No migrations were applied. The database is already up to date.
+2026-05-22 10:57:05.430 +00:00 [INF] Executed DbCommand (8ms) [Parameters=[@ef_filter___tenantId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u
+    WHERE u."TenantId" = @ef_filter___tenantId AND NOT (u."IsDeleted") AND u."Email" = 'admin@example.com')
+2026-05-22 10:57:05.817 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[@ef_filter___tenantId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Products" AS p
+    WHERE p."TenantId" = @ef_filter___tenantId AND NOT (p."IsDeleted"))
+2026-05-22 10:57:05.936 +00:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Int32), @p8='?' (DbType = Guid), @p9='?' (DbType = DateTime), @p10='?' (DbType = Guid), @p11='?' (DbType = DateTime), @p12='?' (DbType = DateTime), @p13='?', @p14='?' (DbType = Boolean), @p15='?', @p16='?' (DbType = Decimal), @p17='?' (DbType = Int32), @p18='?' (DbType = Guid), @p19='?' (DbType = DateTime), @p20='?' (DbType = Guid), @p21='?' (DbType = DateTime), @p22='?' (DbType = DateTime), @p23='?', @p24='?' (DbType = Boolean), @p25='?', @p26='?' (DbType = Decimal), @p27='?' (DbType = Int32), @p28='?' (DbType = Guid), @p29='?' (DbType = DateTime), @p30='?' (DbType = Guid), @p31='?' (DbType = DateTime), @p32='?' (DbType = DateTime), @p33='?', @p34='?', @p35='?' (DbType = Boolean), @p36='?', @p37='?', @p38='?' (DbType = Guid), @p39='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19);
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+INSERT INTO "Users" ("Id", "CreatedAt", "DeletedAt", "Email", "FullName", "IsDeleted", "PasswordHash", "Role", "TenantId", "UpdatedAt")
+VALUES (@p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39);
+2026-05-22 10:57:06.012 +00:00 [WRN] Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+2026-05-22 10:57:06.012 +00:00 [INF] User profile is available. Using '/root/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-22 10:57:06.033 +00:00 [WRN] Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://localhost:5161'.
+2026-05-22 10:57:06.058 +00:00 [INF] Now listening on: http://localhost:5161
+2026-05-22 10:57:06.058 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-22 10:57:06.058 +00:00 [INF] Hosting environment: Development
+2026-05-22 10:57:06.059 +00:00 [INF] Content root path: /workspaces/order-management-api/OrderManagement.API
+2026-05-22 10:57:11.638 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/ - null null
+2026-05-22 10:57:11.692 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/ - 404 0 null 54.8697ms
+2026-05-22 10:57:11.695 +00:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5161/, Response status code: 404
+2026-05-22 10:57:14.714 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.html - null null
+2026-05-22 10:57:14.779 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.html - 200 null text/html;charset=utf-8 64.6386ms
+2026-05-22 10:57:14.956 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.js - null null
+2026-05-22 10:57:14.958 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.js - 200 null application/javascript;charset=utf-8 2.4947ms
+2026-05-22 10:57:15.271 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - null null
+2026-05-22 10:57:15.346 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 74.465ms
+2026-05-22 10:58:10.335 +00:00 [INF] Application is shutting down...

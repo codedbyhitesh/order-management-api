@@ -1,0 +1,15 @@
+/workspaces/order-management-api/OrderManagement.Application/bin/Debug/net10.0/OrderManagement.Application.deps.json
+/workspaces/order-management-api/OrderManagement.Application/bin/Debug/net10.0/OrderManagement.Application.dll
+/workspaces/order-management-api/OrderManagement.Application/bin/Debug/net10.0/OrderManagement.Application.pdb
+/workspaces/order-management-api/OrderManagement.Application/bin/Debug/net10.0/OrderManagement.Domain.dll
+/workspaces/order-management-api/OrderManagement.Application/bin/Debug/net10.0/OrderManagement.Domain.pdb
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderManagement.Application.csproj.AssemblyReference.cache
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderManagement.Application.AssemblyInfoInputs.cache
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderManagement.Application.AssemblyInfo.cs
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderManagement.Application.csproj.CoreCompileInputs.cache
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderMan.B2E1D241.Up2Date
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderManagement.Application.dll
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/refint/OrderManagement.Application.dll
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/OrderManagement.Application.pdb
+/workspaces/order-management-api/OrderManagement.Application/obj/Debug/net10.0/ref/OrderManagement.Application.dll

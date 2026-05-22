@@ -17,3 +17,4 @@
 /workspaces/order-management-api/OrderManagement.Infrastructure/obj/Debug/net10.0/ref/OrderManagement.Infrastructure.dll
 /workspaces/order-management-api/OrderManagement.Infrastructure/bin/Debug/net10.0/OrderManagement.Infrastructure.runtimeconfig.json
 /workspaces/order-management-api/OrderManagement.Infrastructure/obj/Debug/net10.0/OrderManagement.Infrastructure.genruntimeconfig.cache
+/workspaces/order-management-api/OrderManagement.Infrastructure/obj/Debug/net10.0/OrderManagement.Infrastructure.sourcelink.json

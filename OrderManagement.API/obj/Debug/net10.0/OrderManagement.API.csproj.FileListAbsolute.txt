@@ -155,3 +155,8 @@
 /workspaces/order-management-api/OrderManagement.API/bin/Debug/net10.0/FluentValidation.AspNetCore.dll
 /workspaces/order-management-api/OrderManagement.API/bin/Debug/net10.0/FluentValidation.DependencyInjectionExtensions.dll
 /workspaces/order-management-api/OrderManagement.API/bin/Debug/net10.0/Microsoft.Extensions.Caching.StackExchangeRedis.dll
+/workspaces/order-management-api/OrderManagement.API/bin/Debug/net10.0/Asp.Versioning.Abstractions.dll
+/workspaces/order-management-api/OrderManagement.API/bin/Debug/net10.0/Asp.Versioning.Http.dll
+/workspaces/order-management-api/OrderManagement.API/bin/Debug/net10.0/Asp.Versioning.Mvc.dll
+/workspaces/order-management-api/OrderManagement.API/bin/Debug/net10.0/Asp.Versioning.Mvc.ApiExplorer.dll
+/workspaces/order-management-api/OrderManagement.API/obj/Debug/net10.0/OrderManagement.API.sourcelink.json

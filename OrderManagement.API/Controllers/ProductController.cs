@@ -1,3 +1,4 @@
+using Asp.Versioning;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using OrderManagement.Application.DTOs;
@@ -6,16 +7,13 @@ using OrderManagement.Application.Interfaces;
 namespace OrderManagement.API.Controllers;
 
 [ApiController]
-[Route("api/v1/products")]
+[ApiVersion("1.0")]
+[Route("api/v{version:apiVersion}/products")]
 [Authorize]
 public class ProductController : ControllerBase
 {
     private readonly IProductService _productService;
-
-    public ProductController(IProductService productService)
-    {
-        _productService = productService;
-    }
+    public ProductController(IProductService productService) => _productService = productService;
 
     [HttpGet]
     public async Task<IActionResult> GetAll([FromQuery] ProductQueryParams query) =>

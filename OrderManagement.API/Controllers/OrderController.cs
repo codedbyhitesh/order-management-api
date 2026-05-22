@@ -1,3 +1,4 @@
+using Asp.Versioning;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using OrderManagement.Application.DTOs;
@@ -6,16 +7,13 @@ using OrderManagement.Application.Interfaces;
 namespace OrderManagement.API.Controllers;
 
 [ApiController]
-[Route("api/v1/orders")]
+[ApiVersion("1.0")]
+[Route("api/v{version:apiVersion}/orders")]
 [Authorize]
 public class OrderController : ControllerBase
 {
     private readonly IOrderService _orderService;
-
-    public OrderController(IOrderService orderService)
-    {
-        _orderService = orderService;
-    }
+    public OrderController(IOrderService orderService) => _orderService = orderService;
 
     [HttpPost]
     public async Task<IActionResult> Create(CreateOrderRequest request) =>

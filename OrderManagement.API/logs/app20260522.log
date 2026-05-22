@@ -99,3 +99,116 @@ VALUES (@p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39);
 2026-05-22 10:57:15.271 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - null null
 2026-05-22 10:57:15.346 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 74.465ms
 2026-05-22 10:58:10.335 +00:00 [INF] Application is shutting down...
+2026-05-22 11:16:28.232 +00:00 [WRN] Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'RefreshToken'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-05-22 11:16:28.635 +00:00 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-05-22 11:16:28.787 +00:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-05-22 11:16:28.845 +00:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-05-22 11:16:28.859 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-05-22 11:16:28.862 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-05-22 11:16:28.867 +00:00 [INF] No migrations were applied. The database is already up to date.
+2026-05-22 11:16:29.098 +00:00 [INF] Executed DbCommand (8ms) [Parameters=[@ef_filter___tenantId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u
+    WHERE u."TenantId" = @ef_filter___tenantId AND NOT (u."IsDeleted") AND u."Email" = 'admin@example.com')
+2026-05-22 11:16:29.470 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[@ef_filter___tenantId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Products" AS p
+    WHERE p."TenantId" = @ef_filter___tenantId AND NOT (p."IsDeleted"))
+2026-05-22 11:16:29.579 +00:00 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Int32), @p8='?' (DbType = Guid), @p9='?' (DbType = DateTime), @p10='?' (DbType = Guid), @p11='?' (DbType = DateTime), @p12='?' (DbType = DateTime), @p13='?', @p14='?' (DbType = Boolean), @p15='?', @p16='?' (DbType = Decimal), @p17='?' (DbType = Int32), @p18='?' (DbType = Guid), @p19='?' (DbType = DateTime), @p20='?' (DbType = Guid), @p21='?' (DbType = DateTime), @p22='?' (DbType = DateTime), @p23='?', @p24='?' (DbType = Boolean), @p25='?', @p26='?' (DbType = Decimal), @p27='?' (DbType = Int32), @p28='?' (DbType = Guid), @p29='?' (DbType = DateTime), @p30='?' (DbType = Guid), @p31='?' (DbType = DateTime), @p32='?' (DbType = DateTime), @p33='?', @p34='?', @p35='?' (DbType = Boolean), @p36='?', @p37='?', @p38='?' (DbType = Guid), @p39='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19);
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+INSERT INTO "Users" ("Id", "CreatedAt", "DeletedAt", "Email", "FullName", "IsDeleted", "PasswordHash", "Role", "TenantId", "UpdatedAt")
+VALUES (@p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39);
+2026-05-22 11:16:29.679 +00:00 [WRN] Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+2026-05-22 11:16:29.680 +00:00 [INF] User profile is available. Using '/root/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-22 11:16:29.699 +00:00 [WRN] Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://localhost:5161'.
+2026-05-22 11:16:29.725 +00:00 [INF] Now listening on: http://localhost:5161
+2026-05-22 11:16:29.725 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-22 11:16:29.726 +00:00 [INF] Hosting environment: Development
+2026-05-22 11:16:29.726 +00:00 [INF] Content root path: /workspaces/order-management-api/OrderManagement.API
+2026-05-22 11:16:31.968 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/ - null null
+2026-05-22 11:16:32.053 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/ - 404 0 null 87.0875ms
+2026-05-22 11:16:32.056 +00:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5161/, Response status code: 404
+2026-05-22 11:16:35.631 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.html - null null
+2026-05-22 11:16:35.684 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.html - 200 null text/html;charset=utf-8 53ms
+2026-05-22 11:16:35.851 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.js - null null
+2026-05-22 11:16:35.853 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.js - 200 null application/javascript;charset=utf-8 2.2676ms
+2026-05-22 11:16:36.152 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - null null
+2026-05-22 11:16:36.248 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 95.8347ms
+2026-05-22 11:18:19.158 +00:00 [INF] Application is shutting down...
+2026-05-22 11:18:56.474 +00:00 [WRN] Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'RefreshToken'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-05-22 11:18:56.930 +00:00 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-05-22 11:18:57.161 +00:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-05-22 11:18:57.250 +00:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-05-22 11:18:57.275 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-05-22 11:18:57.278 +00:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-05-22 11:18:57.288 +00:00 [INF] No migrations were applied. The database is already up to date.
+2026-05-22 11:18:57.543 +00:00 [INF] Executed DbCommand (9ms) [Parameters=[@ef_filter___tenantId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u
+    WHERE u."TenantId" = @ef_filter___tenantId AND NOT (u."IsDeleted") AND u."Email" = 'admin@example.com')
+2026-05-22 11:18:57.943 +00:00 [INF] Executed DbCommand (2ms) [Parameters=[@ef_filter___tenantId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Products" AS p
+    WHERE p."TenantId" = @ef_filter___tenantId AND NOT (p."IsDeleted"))
+2026-05-22 11:18:58.066 +00:00 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Int32), @p8='?' (DbType = Guid), @p9='?' (DbType = DateTime), @p10='?' (DbType = Guid), @p11='?' (DbType = DateTime), @p12='?' (DbType = DateTime), @p13='?', @p14='?' (DbType = Boolean), @p15='?', @p16='?' (DbType = Decimal), @p17='?' (DbType = Int32), @p18='?' (DbType = Guid), @p19='?' (DbType = DateTime), @p20='?' (DbType = Guid), @p21='?' (DbType = DateTime), @p22='?' (DbType = DateTime), @p23='?', @p24='?' (DbType = Boolean), @p25='?', @p26='?' (DbType = Decimal), @p27='?' (DbType = Int32), @p28='?' (DbType = Guid), @p29='?' (DbType = DateTime), @p30='?' (DbType = Guid), @p31='?' (DbType = DateTime), @p32='?' (DbType = DateTime), @p33='?', @p34='?', @p35='?' (DbType = Boolean), @p36='?', @p37='?', @p38='?' (DbType = Guid), @p39='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19);
+INSERT INTO "Products" ("Id", "CreatedAt", "DeletedAt", "Description", "IsDeleted", "Name", "Price", "Stock", "TenantId", "UpdatedAt")
+VALUES (@p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+INSERT INTO "Users" ("Id", "CreatedAt", "DeletedAt", "Email", "FullName", "IsDeleted", "PasswordHash", "Role", "TenantId", "UpdatedAt")
+VALUES (@p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39);
+2026-05-22 11:18:58.171 +00:00 [WRN] Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+2026-05-22 11:18:58.172 +00:00 [INF] User profile is available. Using '/root/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-22 11:18:58.192 +00:00 [WRN] Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://localhost:5161'.
+2026-05-22 11:18:58.220 +00:00 [INF] Now listening on: http://localhost:5161
+2026-05-22 11:18:58.220 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-22 11:18:58.220 +00:00 [INF] Hosting environment: Development
+2026-05-22 11:18:58.221 +00:00 [INF] Content root path: /workspaces/order-management-api/OrderManagement.API
+2026-05-22 11:19:03.116 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/ - null null
+2026-05-22 11:19:03.187 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/ - 404 0 null 72.8363ms
+2026-05-22 11:19:03.190 +00:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5161/, Response status code: 404
+2026-05-22 11:19:12.419 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.html - null null
+2026-05-22 11:19:12.474 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.html - 200 null text/html;charset=utf-8 54.5881ms
+2026-05-22 11:19:12.597 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/index.js - null null
+2026-05-22 11:19:12.599 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/index.js - 200 null application/javascript;charset=utf-8 2.3287ms
+2026-05-22 11:19:12.959 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - null null
+2026-05-22 11:19:13.052 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 92.6853ms
+2026-05-22 11:19:22.027 +00:00 [INF] Request starting HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - null null
+2026-05-22 11:19:22.032 +00:00 [INF] Request finished HTTP/1.1 GET http://localhost:5161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 4.422ms

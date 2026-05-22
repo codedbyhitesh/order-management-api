@@ -1,9 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "RKDZWU0u/GE=",
+  "dgSpecHash": "k13BrtBXRRo=",
   "success": true,
   "projectFilePath": "/workspaces/order-management-api/OrderManagement.API/OrderManagement.API.csproj",
   "expectedPackageFiles": [
+    "/root/.nuget/packages/asp.versioning.abstractions/10.0.0/asp.versioning.abstractions.10.0.0.nupkg.sha512",
+    "/root/.nuget/packages/asp.versioning.http/10.0.0/asp.versioning.http.10.0.0.nupkg.sha512",
+    "/root/.nuget/packages/asp.versioning.mvc/10.0.0/asp.versioning.mvc.10.0.0.nupkg.sha512",
+    "/root/.nuget/packages/asp.versioning.mvc.apiexplorer/10.0.0/asp.versioning.mvc.apiexplorer.10.0.0.nupkg.sha512",
     "/root/.nuget/packages/automapper/16.1.1/automapper.16.1.1.nupkg.sha512",
     "/root/.nuget/packages/bcrypt.net-next/4.2.0/bcrypt.net-next.4.2.0.nupkg.sha512",
     "/root/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512",
